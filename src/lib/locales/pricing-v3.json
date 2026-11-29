@@ -1,0 +1,105 @@
+{
+  "plans": {
+    "headline": "VIP access & deals from {perMonth} a month.",
+    "sub": "Billed {yearly} a year, or {quarterly} a quarter. Reseller teams save more on every additional seat."
+  },
+  "shipped": {
+    "headline": "{count} verified accounts. {recent} listed in the last 30 days.",
+    "line": "Every listing is inspected for clean binds and authentic skins. Click one to take a closer look."
+  },
+  "buildCost": {
+    "headline": "Building a high-tier account takes years. Grab one ready-to-play from {yearly}.",
+    "rate": "Your estimated budget",
+    "hoursLabel": "Months spent grinding skins",
+    "yours": "Top-up & grind yourself",
+    "ours": "Verified account from DriveX",
+    "payback": "Save {time} of grinding and event waiting instantly.",
+    "minutes": "{n} minutes",
+    "hour": "1 hour",
+    "hours": "{n} hours"
+  },
+  "quotes": {
+    "headline": "From gamers who traded with us."
+  },
+  "libraryOrKit": {
+    "headline": "Single Accounts or VIP Access.",
+    "sub": "Choose how you want to shop -- buy a single verified account one-time or unlock VIP reseller benefits.",
+    "library": {
+      "title": "VIP Marketplace Access",
+      "line": "Early access to rare MLBB drops, priority support, and exclusive member discounts on every account.",
+      "facts": [
+        {
+          "label": "Verified Stock",
+          "value": "{count} and counting"
+        },
+        {
+          "label": "VIP Plan",
+          "value": "From {perMonth} a month"
+        },
+        {
+          "label": "Protection",
+          "value": "Lifetime Warranty"
+        }
+      ],
+      "cta": "Browse accounts"
+    },
+    "kit": {
+      "title": "Curated Account Bundles",
+      "line": "High-tier MLBB accounts featuring rare Collector, Legend, and limited event skins ready for instant handover.",
+      "facts": [
+        {
+          "label": "Tiers",
+          "value": "{names}"
+        },
+        {
+          "label": "Price",
+          "value": "{price} one-time"
+        },
+        {
+          "label": "Handover",
+          "value": "Clean Bind · Instant"
+        }
+      ],
+      "cta": "See collections"
+    },
+    "stack": "VIP members get up to 20% off special account bundles and early alerts before public listing."
+  },
+  "students": {
+    "headline": "Community & loyal buyer perks.",
+    "line": "Active member of the DriveX Gaming community? Message us with your previous order ID for exclusive repeat-buyer discounts.",
+    "cta": "Claim your discount"
+  },
+  "faq": {
+    "headline": "Questions before you pay.",
+    "subtext": "Quick answers on payments, handover, and warranty.",
+    "items": [
+      {
+        "q": "What payment methods can I use?",
+        "a": "We accept KBZPay, WavePay, Thai Bank Transfer (PromptPay), and international card payments via Stripe. Message us if you need a local bank QR."
+      },
+      {
+        "q": "How fast do I get my account after payment?",
+        "a": "Once payment is verified, handover starts immediately -- usually completed within 5 to 15 minutes with full Moonton email transfer."
+      },
+      {
+        "q": "What is DriveX Gaming's refund policy?",
+        "a": "If an account does not match the listed skins, rank, or clean bind status before handover is finalized, we provide a full refund or instant replacement. Completed handovers (after {cap} verification checks) and one-time account purchases are final once full access is transferred."
+      },
+      {
+        "q": "Can I cancel my VIP plan anytime?",
+        "a": "Yes. You can cancel from your account page at any time and keep VIP benefits until the end of your current billing period."
+      },
+      {
+        "q": "Are single accounts included in the VIP subscription?",
+        "a": "No. Individual MLBB accounts and curated bundles are one-time purchases. VIP membership gives you early drop access, priority sourcing, and member discounts."
+      },
+      {
+        "q": "Do you guarantee clean binds?",
+        "a": "Yes. Every account is checked before handover to ensure all third-party binds are cleared and only your Moonton email remains linked."
+      }
+    ]
+  },
+  "endCta": {
+    "headline": "Explore {count} verified accounts starting from {perMonth}."
+  }
+}

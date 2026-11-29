@@ -1,0 +1,17 @@
+{
+  "hero": {
+    "stamp": "Support · Updated",
+    "updatedFallback": "recently",
+    "headline": "Questions and answers.",
+    "subtext": "Everything you need to know about DriveX Gaming -- account verification, handover process, payment methods, and lifetime warranty. If your question isn't here, message us."
+  },
+  "group": {
+    "questionsCountSuffix": "questions"
+  },
+  "endCta": {
+    "headline": "That covers it.",
+    "subtext": "Still have a question about an account or payment? Message our team directly or browse available accounts now.",
+    "primaryLabel": "Browse accounts",
+    "secondaryLabel": "Contact us"
+  }
+}

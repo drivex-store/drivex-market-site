@@ -1,0 +1,283 @@
+{
+  "endCta": {
+    "headline": "Upgrade to your dream MLBB account today.",
+    "subtext": "Browse verified accounts, inspect every skin, and get instant handover with lifetime warranty.",
+    "primaryLabel": "Browse accounts",
+    "secondaryLabel": "Contact support"
+  },
+  "faq": {
+    "headline": "Questions and answers.",
+    "subtext": "Everything worth knowing before buying. Full list lives on the FAQ page.",
+    "ctaLabel": "See all questions",
+    "items": [
+      {
+        "q": "What is DriveX Gaming?",
+        "a": "DriveX Gaming (DriveX Store) is a trusted MLBB and game accounts marketplace trusted by over 102K+ gamers. Every account goes through strict ownership verification and clean bind checks before being listed."
+      },
+      {
+        "q": "How often are new MLBB accounts listed?",
+        "a": "We list fresh, verified MLBB accounts daily -- ranging from budget-friendly starter accounts to high-tier Collector, Legend, and rare event skin accounts."
+      },
+      {
+        "q": "How is DriveX Gaming different from random social media sellers?",
+        "a": "Unlike unverified peer-to-peer trades, DriveX Gaming inspects every account's bind history, guarantees clean third-party unbinding, handles step-by-step Moonton email transfers, and backs verified accounts with a lifetime warranty."
+      },
+      {
+        "q": "How long does the account handover take?",
+        "a": "Handover is fast and usually completed within 5 to 15 minutes after payment confirmation. Our support team stays with you until the Moonton email and password are fully changed to yours."
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "We accept KBZPay, WavePay, Thai Bank Transfer (PromptPay), and international card payments via Stripe."
+      },
+      {
+        "q": "Are all third-party binds removed before delivery?",
+        "a": "Yes. Every account is checked to ensure clean binds (no lingering Facebook, TikTok, VK, or Game Center connections) so you receive 100% full ownership."
+      },
+      {
+        "q": "Do you offer budget or starter MLBB accounts?",
+        "a": "Yes. Alongside Collector and Legend tier accounts, we regularly drop verified starter and mid-tier accounts at affordable prices."
+      },
+      {
+        "q": "How does the Lifetime Warranty work?",
+        "a": "Our Lifetime Warranty protects buyers against account retrieval by the original owner. Keep your transaction receipt and follow our security checklist after handover to remain fully protected."
+      },
+      {
+        "q": "Can I sell or trade in my MLBB account to DriveX Gaming?",
+        "a": "Yes. We buy and trade verified MLBB accounts. Message our support team with your skin list, rank, and bind details for a quick quote."
+      },
+      {
+        "q": "Do VIP members get discounts on account bundles?",
+        "a": "Yes. Active DriveX VIP members receive exclusive discounts and early access to newly listed Collector and Legend accounts."
+      },
+      {
+        "q": "What is DriveX Gaming's refund policy?",
+        "a": "If an account does not match the listed skins, rank, or clean bind status prior to handover completion, you receive a 100% full refund or instant replacement."
+      }
+    ]
+  },
+  "header": {
+    "actions": {
+      "account": "Account",
+      "login": "Login",
+      "getAccess": "Browse accounts"
+    },
+    "logoByline": "by DriveX Store",
+    "latestComponentLabel": "Latest account",
+    "marquee": {
+      "label": "Safe, Fast & Verified MLBB Accounts · Lifetime Warranty",
+      "labelMenuKit": "New Collector & Legend Account Drops Available"
+    },
+    "nav": {
+      "library": {
+        "label": "Accounts",
+        "intro": {
+          "eyebrow": "Marketplace",
+          "heading": "Verified, not risky random trades.",
+          "text": "Every MLBB account inspected for clean binds and authentic skins. Filter by tier, preview details, and buy safely.",
+          "ctaLabel": "Browse all accounts"
+        },
+        "columns": {
+          "byCategory": "By tier",
+          "collections": "Collections"
+        },
+        "links": {
+          "allComponents": "All accounts",
+          "mostPopular": "Most popular",
+          "saved": "Saved",
+          "showcase": "Reviews"
+        }
+      },
+      "kits": {
+        "label": "Bundles",
+        "badge": "New",
+        "intro": {
+          "eyebrow": "Special Collections",
+          "heading": "Curated high-tier accounts.",
+          "text": "Hand-picked MLBB account bundles featuring rare Collector, Legend, KOF, and Aspirants skins. Clean bind guaranteed with lifetime warranty.",
+          "ctaLabel": "See Featured Bundles"
+        },
+        "columns": {
+          "theKits": "Collections",
+          "learn": "Guides",
+          "stayClose": "More"
+        },
+        "links": {
+          "revealKit": "Collector Tier",
+          "menuKit": "Legend Tier",
+          "whatAKitIs": "How verification works",
+          "kitVsLibrary": "VIP vs. Single Buy",
+          "foundingOffer": "Special offers",
+          "roadmap": "Upcoming drops",
+          "pricing": "Pricing"
+        },
+        "featured": {
+          "eyebrow": "Featured",
+          "title": "Legend & Collector Tier",
+          "imageAlt": "DriveX Gaming Featured Accounts"
+        }
+      },
+      "learn": {
+        "label": "Guides",
+        "intro": {
+          "eyebrow": "Safety, handover, warranty",
+          "heading": "Trade with confidence.",
+          "text": "Step-by-step guides on Moonton email transfer, securing your new account, payment methods, and how our lifetime warranty protects you.",
+          "ctaLabel": "Read guides"
+        },
+        "columns": {
+          "concepts": "Safety Guides",
+          "explore": "Explore"
+        },
+        "links": {
+          "easing": "Moonton Bind",
+          "scroll": "Email Transfer",
+          "timeline": "Handover Steps",
+          "text": "Security Tips",
+          "react": "Payment Guide",
+          "performance": "Warranty Rules",
+          "plugins": "Verification",
+          "patterns": "Account Tiers",
+          "freeTools": "Price Check",
+          "documentation": "Documentation",
+          "comparisons": "Why DriveX"
+        }
+      },
+      "docs": {
+        "label": "Guides"
+      },
+      "pricing": {
+        "label": "Pricing"
+      },
+      "showcase": {
+        "label": "Reviews"
+      }
+    }
+  },
+  "footer": {
+    "columns": {
+      "platform": "Platform",
+      "library": "Marketplace",
+      "kits": "Collections"
+    },
+    "platformLinks": {
+      "howItWorks": "How it works",
+      "documentation": "Buying guides",
+      "mcpServer": "Trade verification",
+      "learnGsap": "Account security",
+      "freeTools": "Account valuation",
+      "compare": "Why DriveX",
+      "stateOfWebAnimation": "Warranty policy",
+      "changelog": "Recent drops",
+      "roadmap": "Upcoming stock",
+      "pricing": "Pricing & VIP",
+      "faqs": "FAQs",
+      "affiliates": "Reseller program"
+    },
+    "libraryLinks": {
+      "allComponents": "All accounts",
+      "showcase": "Customer reviews"
+    },
+    "kitsLinks": {
+      "seeTheKits": "See bundles",
+      "whatAKitIs": "How verification works",
+      "kitVsLibrary": "VIP vs. Single Buy",
+      "foundingOffer": "Special offers"
+    },
+    "legalLinks": {
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies",
+      "refund": "Refund"
+    },
+    "status": {
+      "justShipped": "Just listed:",
+      "default": "Verified accounts updated daily"
+    },
+    "relativeTime": {
+      "today": "today",
+      "yesterday": "yesterday",
+      "daysAgo": "{n} days ago",
+      "weekAgo": "1 week ago",
+      "weeksAgo": "{n} weeks ago",
+      "monthAgo": "1 month ago",
+      "monthsAgo": "{n} months ago"
+    },
+    "studioClock": "{time} ICT",
+    "askAi": "Learn about DriveX Gaming on",
+    "contact": "Contact",
+    "copyright": "© {year} DriveX Gaming",
+    "builtBy": "Operated by",
+    "builtByName": "DriveX Store",
+    "cookiePreferences": "Cookie Preferences"
+  },
+  "starterPack": {
+    "headline": "Fresh starter deals every week.",
+    "body": "Get notified when affordable, clean-bind MLBB starter accounts and special flash deals drop at DriveX Gaming. Fast handover, full support.",
+    "buttonLabel": "Get deal alerts"
+  },
+  "docCapture": {
+    "headline": "Looking for a specific MLBB account?",
+    "body": "Join our alert list for weekly verified MLBB drops, rare skin listings, and exclusive DriveX Gaming member deals.",
+    "railBody": "Weekly verified MLBB account drops and exclusive deals.",
+    "buttonLabel": "Get deal alerts"
+  },
+  "testimonials": {
+    "heading": "Trusted by 102K+ gamers across the community.",
+    "sub": "Real buyers and MLBB players who traded safely with DriveX Gaming.",
+    "items": [
+      {
+        "body": "Super fast transaction and smooth Moonton email transfer. Bought a Collector skin account and the admin guided me through every security step in under 10 minutes.",
+        "name": "Min Kaung",
+        "role": "Verified Buyer · Mythical Glory"
+      },
+      {
+        "body": "Clean bind exactly as described. Paid via KBZPay and got my login details right away. Easily the most reliable MLBB store I have dealt with.",
+        "name": "Flash Nikk",
+        "role": "Verified Buyer · Collector Tier"
+      },
+      {
+        "body": "Bought two accounts from DriveX Gaming already. Zero issues, responsive support, and the lifetime warranty gives real peace of mind.",
+        "name": "Lawi Chan",
+        "role": "Repeat Customer"
+      }
+    ]
+  },
+  "valueMath": {
+    "headline": "What topping up skins yourself costs.",
+    "intro": "Compare the real diamond cost of spinning Collector, Legend, and Event skins yourself versus buying a verified account.",
+    "usageAria": "Select account tier",
+    "usage": {
+      "site": "Starter",
+      "projects": "Collector",
+      "client": "World Collector"
+    },
+    "modeLabel": "Estimated diamond & event recharge cost",
+    "modeAria": "Standard recharge or event discounts",
+    "mode": {
+      "hand": "Direct Top-Up",
+      "ai": "Event Draws"
+    },
+    "rows": {
+      "design": "Collector & Legend skin draws",
+      "build": "Collab & Limited event skins",
+      "responsive": "Max emblems & recall effects",
+      "qa": "Time spent grinding rank & BP"
+    },
+    "rowTotal": "Estimated value",
+    "savedLabel": "What you save with DriveX Gaming",
+    "savedHours": "Save up to {hours}+ hours of grinding and event waiting.",
+    "points": {
+      "components": "{count} verified accounts ready to play immediately.",
+      "breakEven": "Get rare limited skins for a fraction of original top-up cost.",
+      "ownership": "100% clean bind handover with DriveX lifetime warranty."
+    },
+    "compareBuildLabel": "Top-up yourself",
+    "compareUsLabel": "With DriveX Gaming",
+    "compareBuildValue": "€{money}",
+    "priceLine": "From €{price}.",
+    "priceSupport": "Verified clean-bind accounts with instant handover and support.",
+    "ctaLanding": "Browse accounts",
+    "ctaPricing": "See deals"
+  }
+}
