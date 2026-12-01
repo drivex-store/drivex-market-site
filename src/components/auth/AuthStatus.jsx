@@ -73,7 +73,7 @@ export function AuthStatus({
               <>
                 {'Something off?'}
                 {' '}
-                <NavLink href="mailto:julian@annnimate.com" inline className="text-foreground">
+                <NavLink href="mailto:hello@ymtu.qd.je" inline className="text-foreground">
                   Reply to any of our emails
                 </NavLink>
                 {' '}
