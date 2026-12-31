@@ -1,26 +1,34 @@
 'use client';
 
-// Variable Mapping: e -> latestAnimation, i -> categories, n -> columns
 import { useMemo } from 'react';
-import { AnnnimateLogo } from '@/shared/brand/AnnnimateLogo'; // NOTE: module id: 843028
-// UNRESOLVED: The animated footer artwork's export name and implementation are absent.
-import { FooterArtwork } from '@/shared/brand/FooterArtwork'; // NOTE: module id: 503433
-import NavLink from '@/components/navigations/NavLink'; // NOTE: module id: 520237
-import TransitionLink from '@/components/navigations/TransitionLink'; // NOTE: module id: 101836
-import NewsletterSignup, { NewsletterEyebrow } from '@/layout/newsletter/NewsletterSignup'; // NOTE: module id: 42242
-import { useCategories } from '@/hooks/useCategories'; // NOTE: module id: 87207
-import { translate } from '@/lib/i18n/translate'; // NOTE: module id: 398682
-import { kitsColumn, legalLinks, platformColumn, socialLinks } from '@/lib/config/marketingFooter.config'; // NOTE: module id: 297428
-import { AskAI } from '@/layout/footer/AskAI'; // NOTE: module id: 297428
-import { FooterAccordion } from '@/layout/footer/FooterAccordion'; // NOTE: module id: 297428
-import { FooterStatus } from '@/layout/footer/FooterStatus'; // NOTE: module id: 297428
-import { LandingDivider } from '@/layout/footer/LandingDivider'; // NOTE: module id: 297428
-import { StudioClock } from '@/layout/footer/StudioClock'; // NOTE: module id: 297428
+import { AnnnimateLogo } from '@/shared/brand/AnnnimateLogo';
+import { FooterArtwork } from '@/shared/brand/FooterArtwork';
+import NavLink from '@/components/navigations/NavLink';
+import TransitionLink from '@/components/navigations/TransitionLink';
+import NewsletterSignup, { NewsletterEyebrow } from '@/layout/newsletter/NewsletterSignup';
+import { useCategories } from '@/hooks/useCategories';
+import { translate } from '@/lib/i18n/translate';
+import {
+  kitsColumn,
+  legalLinks,
+  platformColumn,
+  socialLinks,
+} from '@/lib/config/marketingFooter.config';
+import { AskAI } from '@/layout/footer/AskAI';
+import { FooterAccordion } from '@/layout/footer/FooterAccordion';
+import { FooterStatus } from '@/layout/footer/FooterStatus';
+import { LandingDivider } from '@/layout/footer/LandingDivider';
+import { StudioClock } from '@/layout/footer/StudioClock';
 
-// NOTE: module id: 297428
-export default function MarketingFooter({ latestAnimation }) {
-  const categories = useCategories();
-  const columns = useMemo(() => [
+const socialIconLinkClass =
+  'flex size-40 items-center justify-center text-foreground transition-colors lg:size-32 duration-(--duration-fast) ease-(--ease-expo-out) hover:text-foreground-muted';
+const desktopNavColumnClass = 'hidden lg:col-span-2 lg:block';
+const legalLinkClass = 'text-mono-sm -mx-12 -my-6 text-foreground';
+const cookieButtonClass =
+  'text-mono-sm inline-flex items-center text-foreground-muted transition-colors duration-300 ease-out hover:text-foreground';
+
+function buildFooterColumns(categories) {
+  return [
     platformColumn,
     {
       label: translate('common.footer.columns.library'),
@@ -34,12 +42,70 @@ export default function MarketingFooter({ latestAnimation }) {
       ],
     },
     kitsColumn,
-  ], [categories]);
+  ];
+}
+
+function openCookiePreferences() {
+  window.dispatchEvent(new CustomEvent('annnimate:open-cookie-preferences'));
+}
+
+function SocialLinkItem({ link }) {
+  const { label, href, Icon } = link;
 
   return (
-    <footer data-theme="dark" className="annnimate-footer relative bg-background px-8 pb-8 lg:px-32 lg:pb-32">
-      <div data-theme="light" className="relative z-[20] px-16 py-24 lg:p-48 overflow-hidden bg-background text-foreground">
-        <div className="w-full max-w-[calc(var(--v2-max,1920px)-64px)] mx-auto py-24">
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      className={socialIconLinkClass}
+    >
+      <Icon className="size-20" aria-hidden="true" />
+    </a>
+  );
+}
+
+function DesktopFooterColumn({ column, index }) {
+  return (
+    <nav
+      aria-label={column.label}
+      className={index === 0 ? `${desktopNavColumnClass} lg:col-start-7` : desktopNavColumnClass}
+    >
+      <p className="text-mono-sm mb-24 text-foreground-muted">{column.label}</p>
+      <ul className="flex flex-col">
+        {column.links.map((link) => (
+          <li key={link.label}>
+            <NavLink
+              href={link.href}
+              variant="nav"
+              target={link.external ? '_blank' : undefined}
+              rel={link.external ? 'noopener noreferrer' : undefined}
+              className="text-body-sm -mx-12 text-foreground"
+            >
+              {link.label}
+            </NavLink>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+export default function MarketingFooter({ latestAnimation }) {
+  const categories = useCategories();
+  const columns = useMemo(() => buildFooterColumns(categories), [categories]);
+  const copyrightText = translate('common.footer.copyright', { year: new Date().getFullYear() });
+
+  return (
+    <footer
+      data-theme="dark"
+      className="annnimate-footer relative bg-background px-8 pb-8 lg:px-32 lg:pb-32"
+    >
+      <div
+        data-theme="light"
+        className="relative z-[20] overflow-hidden bg-background px-16 py-24 text-foreground lg:p-48"
+      >
+        <div className="mx-auto w-full max-w-[calc(var(--v2-max,1920px)-64px)] py-24">
           <div className="grid grid-cols-12 items-center gap-16">
             <div className="col-span-12 md:col-span-7">
               <FooterStatus latest={latestAnimation} />
@@ -47,13 +113,15 @@ export default function MarketingFooter({ latestAnimation }) {
             <div className="col-span-12 md:col-span-5 md:justify-self-end">
               <div className="flex flex-wrap items-center gap-x-24 gap-y-12">
                 <AskAI />
-                <span className="hidden md:inline"><StudioClock /></span>
+                <span className="hidden md:inline">
+                  <StudioClock />
+                </span>
               </div>
             </div>
           </div>
         </div>
         <LandingDivider />
-        <div className="w-full max-w-[calc(var(--v2-max,1920px)-64px)] mx-auto py-32 lg:py-64">
+        <div className="mx-auto w-full max-w-[calc(var(--v2-max,1920px)-64px)] py-32 lg:py-64">
           <div className="grid grid-cols-12 gap-16 gap-y-64">
             <div className="col-span-12 flex flex-col gap-32 lg:col-span-5">
               <TransitionLink href="/" aria-label="Annnimate home" className="inline-block w-fit">
@@ -66,17 +134,8 @@ export default function MarketingFooter({ latestAnimation }) {
                 inputSize="lg"
               />
               <div className="flex flex-wrap items-center gap-x-12 gap-y-16">
-                {socialLinks.map(({ label, href, Icon }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={label}
-                    className="flex size-40 items-center justify-center text-foreground transition-colors lg:size-32 duration-(--duration-fast) ease-(--ease-expo-out) hover:text-foreground-muted"
-                  >
-                    <Icon className="size-20" aria-hidden="true" />
-                  </a>
+                {socialLinks.map((link) => (
+                  <SocialLinkItem key={link.label} link={link} />
                 ))}
                 <NavLink href="/contact" variant="nav" className="text-mono-sm text-foreground">
                   {translate('common.footer.contact')}
@@ -96,36 +155,15 @@ export default function MarketingFooter({ latestAnimation }) {
               ))}
             </div>
             {columns.map((column, index) => (
-              <nav
-                key={column.label}
-                aria-label={column.label}
-                className={`hidden lg:col-span-2 lg:block ${index === 0 ? 'lg:col-start-7' : ''}`}
-              >
-                <p className="text-mono-sm mb-24 text-foreground-muted">{column.label}</p>
-                <ul className="flex flex-col">
-                  {column.links.map((link) => (
-                    <li key={link.label}>
-                      <NavLink
-                        href={link.href}
-                        variant="nav"
-                        target={link.external ? '_blank' : undefined}
-                        rel={link.external ? 'noopener noreferrer' : undefined}
-                        className="text-body-sm -mx-12 text-foreground"
-                      >
-                        {link.label}
-                      </NavLink>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
+              <DesktopFooterColumn key={column.label} column={column} index={index} />
             ))}
           </div>
         </div>
         <LandingDivider />
-        <div className="w-full max-w-[calc(var(--v2-max,1920px)-64px)] mx-auto pt-24">
+        <div className="mx-auto w-full max-w-[calc(var(--v2-max,1920px)-64px)] pt-24">
           <div className="flex flex-col items-start justify-between gap-12 md:flex-row md:items-center">
             <div className="text-mono-sm flex flex-wrap items-center gap-x-8 gap-y-4 text-foreground-muted">
-              <span>{translate('common.footer.copyright', { year: new Date().getFullYear() })}</span>
+              <span>{copyrightText}</span>
               <span className="opacity-40">·</span>
               <span>{translate('common.footer.builtBy')}</span>
               <NavLink
@@ -133,7 +171,7 @@ export default function MarketingFooter({ latestAnimation }) {
                 variant="nav"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-mono-sm -mx-12 -my-6 text-foreground"
+                className={legalLinkClass}
               >
                 {translate('common.footer.builtByName')}
               </NavLink>
@@ -144,16 +182,12 @@ export default function MarketingFooter({ latestAnimation }) {
                   key={link.href}
                   href={link.href}
                   variant="nav"
-                  className="text-mono-sm -mx-12 -my-6 text-foreground"
+                  className={legalLinkClass}
                 >
                   {link.label}
                 </NavLink>
               ))}
-              <button
-                type="button"
-                onClick={() => window.dispatchEvent(new CustomEvent('annnimate:open-cookie-preferences'))}
-                className="text-mono-sm inline-flex items-center text-foreground-muted transition-colors duration-300 ease-out hover:text-foreground"
-              >
+              <button type="button" onClick={openCookiePreferences} className={cookieButtonClass}>
                 {translate('common.footer.cookiePreferences')}
               </button>
             </div>
